@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Furahia Wanawake</title>
+<meta name="description" content="Furahia Wanawake: a cooperative of women seaweed farmers in Paje, Zanzibar. 100% natural seaweed cosmetics, farm tours and shop visits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Mar de Paje (verde azulado) + alga seca (ámbar) sobre arena */
+:root{--sea:#0f5d63;--deep:#0a3b40;--sand:#f6f1e7;--card:#fffdf8;--weed:#b5651d;--ink:#1d2523;--muted:#5d6865;--line:#e6ddcc;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding-left:16px;padding-right:16px}
+.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600}
+.kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--weed);font-weight:600}
+h2.serif{font-size:clamp(32px,5vw,50px);line-height:1.05;margin-top:8px}
+
+/* Top + hero */
+.top{position:absolute;top:22px;left:0;right:0;z-index:2}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.top b{color:#fff;font-family:'Cormorant Garamond',serif;font-size:22px;line-height:1.1;text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.top a{color:#fff;text-decoration:none;font-size:14px;font-weight:500;background:rgba(255,255,255,.18);padding:8px 14px;border-radius:999px;backdrop-filter:blur(6px);white-space:nowrap}
+.hero{position:relative;min-height:90vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(6,35,38,.88) 0%,rgba(6,35,38,.35) 50%,rgba(6,35,38,.1) 100%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:56px;width:100%}
+.loc{font-size:12px;letter-spacing:.24em;text-transform:uppercase;opacity:.9}
+.hero h1{font-size:clamp(40px,7vw,78px);line-height:1;margin:12px 0 16px;max-width:860px}
+.hero p{font-size:clamp(16px,2.2vw,19px);max-width:580px;opacity:.92}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#063b1b;font-weight:600;padding:14px 22px;border-radius:999px;text-decoration:none}
+.cta svg{width:20px;height:20px}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:26px}
+.ghost{color:#fff;font-weight:500;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5)}
+
+.promises{display:flex;flex-wrap:wrap;gap:10px 28px;padding:20px 0;border-bottom:1px solid var(--line);font-weight:500;font-size:15px}
+.promises span::before{content:'✓';color:var(--sea);font-weight:700;margin-right:8px}
+
+/* Story */
+.story{padding-block:72px 40px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.step{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 1px 0 var(--line)}
+.step img{aspect-ratio:4/5;width:100%;object-fit:cover}
+.step div{padding:16px 18px 20px}
+.step .n{font-size:12px;color:var(--weed);font-weight:600;letter-spacing:.12em}
+.step h3{font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1.1;margin:4px 0 6px}
+.step p{font-size:14.5px;color:var(--muted)}
+
+/* About */
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding-block:56px}
+.about img{border-radius:18px;aspect-ratio:3/2;width:100%;object-fit:cover}
+.about p{color:var(--muted);font-size:17px;margin-top:14px;max-width:560px}
+
+.meaning{font-style:italic;font-family:'Cormorant Garamond',serif;font-size:clamp(18px,2.4vw,22px);margin-top:10px;max-width:620px;opacity:.95}
+.lead{color:var(--muted);font-size:17px;max-width:640px;margin-top:10px}
+.pphotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px 0 22px}
+.pphotos img{aspect-ratio:4/3;width:100%;object-fit:cover;border-radius:14px}
+.products .ask{display:inline-flex}
+.visit{background:#eae2d2;padding:64px 0}
+.vgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:26px}
+.how{margin-top:22px;color:var(--ink);max-width:700px}
+/* Products */
+.products{padding-block:56px 72px;border-top:1px solid var(--line)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-top:28px}
+.card{background:var(--card);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--line)}
+.card img{aspect-ratio:4/3;width:100%;object-fit:cover}
+.card .b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-family:'Cormorant Garamond',serif;font-size:28px;line-height:1.05}
+.card p{color:var(--muted);font-size:15px;flex:1}
+.price{font-weight:600;color:var(--sea)}
+.ask{display:inline-flex;justify-content:center;align-items:center;gap:8px;background:var(--deep);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 16px;border-radius:12px;margin-top:4px}
+.ask svg{width:18px;height:18px;fill:var(--wa)}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding-bottom:72px}
+.gallery img{aspect-ratio:1;width:100%;object-fit:cover;border-radius:12px}
+
+.closing{background:var(--deep);color:#fff;text-align:center;padding:72px 0}
+.closing h2{font-size:clamp(30px,5vw,46px);line-height:1.08;max-width:700px;margin:0 auto 12px}
+.closing p{opacity:.8;margin-bottom:26px}
+footer{background:var(--deep);color:rgba(255,255,255,.55);font-size:12px;text-align:center;padding:0 0 32px}
+.float{position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:5}
+.float svg{width:30px;height:30px;fill:#fff}
+
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){
+  .vgrid{grid-template-columns:1fr}
+  .pphotos{grid-template-columns:1fr 1fr}
+  .pphotos img:last-child{display:none}
+  .about{grid-template-columns:1fr;gap:20px;padding-block:40px}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero{min-height:82vh}
+  .top b{font-size:18px;max-width:60%}
+}
+@media (max-width:480px){.steps{grid-template-columns:1fr}.step img{aspect-ratio:4/3}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></symbol></svg>
+
+<div class="top"><div class="wrap"><b id="brand"></b><a href="#visit">Visit us</a></div></div>
+
+<section class="hero">
+  <img id="heroImg" alt="">
+  <div class="wrap">
+    <div class="loc" id="loc"></div>
+    <h1 class="serif" id="headline"></h1>
+    <p id="intro"></p>
+    <p class="meaning" id="meaning"></p>
+    <div class="links">
+      <a class="cta" id="ctaHero" target="_blank" rel="noopener"><svg fill="currentColor"><use href="#wa"/></svg>Order on WhatsApp</a>
+      <a class="ghost" href="#visit">Book a visit ↓</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="promises" id="promises"></div></div>
+
+<section class="wrap about">
+  <img id="aboutImg" alt="">
+  <div><div class="kicker">Our cooperative</div><h2 class="serif" id="aboutTitle"></h2><div id="about"></div></div>
+</section>
+
+<section class="wrap story" id="story">
+  <div class="kicker">From the tide to your skin</div>
+  <h2 class="serif" id="doTitle"></h2>
+  <p class="lead" id="doIntro"></p>
+  <div class="steps" id="steps"></div>
+</section>
+
+<section class="wrap products" id="products">
+  <div class="kicker">Handmade with seaweed</div>
+  <h2 class="serif" id="productsTitle"></h2>
+  <p class="lead" id="productsText"></p>
+  <div class="pphotos" id="pphotos"></div>
+  <a class="ask" id="askProducts" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Ask about our products</a>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="kicker">Come to Paje</div>
+    <h2 class="serif" id="visitTitle"></h2>
+    <p class="lead" id="visitIntro"></p>
+    <div class="vgrid" id="vgrid"></div>
+    <p class="how"><strong>How to book:</strong> <span id="visitHow"></span></p>
+  </div>
+</section>
+
+<div class="wrap gallery" id="gallery"></div>
+
+<section class="closing">
+  <div class="wrap">
+    <h2 class="serif">Contact us</h2>
+    <p id="contactLine"></p>
+    <a class="cta" id="ctaEnd" target="_blank" rel="noopener"><svg fill="currentColor"><use href="#wa"/></svg>Chat with us</a>
+  </div>
+</section>
+<footer><div class="wrap" id="foot"></div></footer>
+<a class="float" id="float" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script src="config.js"></script>
+<script>
+const S = window.SITE, $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const wa = t => `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(t)}`;
+document.title = S.brand;
+$('brand').textContent = S.brand; $('loc').textContent = S.location;
+$('heroImg').src = S.heroPhoto; $('headline').textContent = S.headline; $('intro').textContent = S.intro;
+const hi = `Hello ${S.contactName}!`;
+const general = wa(`${hi} I saw the Furahia Wanawake website and I would like more information.`);
+['ctaHero','float','ctaEnd'].forEach(id => $(id).href = general);
+$('meaning').textContent = S.nameMeaning;
+$('promises').innerHTML = S.promises.map(p => `<span>${esc(p)}</span>`).join('');
+$('aboutImg').src = S.aboutPhoto; $('aboutTitle').textContent = S.aboutTitle;
+$('about').innerHTML = S.about.map(t => `<p>${esc(t)}</p>`).join('');
+$('doTitle').textContent = S.doTitle; $('doIntro').textContent = S.doIntro;
+$('steps').innerHTML = window.STEPS.map((s,i) => `<article class="step"><img src="${esc(s.photo)}" alt="${esc(s.title)}" loading="lazy"><div><span class="n">0${i+1}</span><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div></article>`).join('');
+$('productsTitle').textContent = S.productsTitle; $('productsText').textContent = S.productsText;
+$('pphotos').innerHTML = S.productPhotos.map(p => `<img src="${esc(p)}" alt="Furahia Wanawake natural products" loading="lazy">`).join('');
+$('askProducts').href = wa(`${hi} I would like to know which seaweed products you have and their prices.`);
+$('visitTitle').textContent = S.visitTitle; $('visitIntro').textContent = S.visitIntro; $('visitHow').textContent = S.visitHow;
+$('vgrid').innerHTML = window.VISITS.map(v => `<article class="card"><img src="${esc(v.photo)}" alt="${esc(v.name)}" loading="lazy"><div class="b"><h3>${esc(v.name)}</h3><p>${esc(v.text)}</p><a class="ask" target="_blank" rel="noopener" href="${wa(`${hi} I would like to book a ${v.name}. Date: __. We are __ people.`)}"><svg><use href="#wa"/></svg>Book ${esc(v.name)}</a></div></article>`).join('');
+$('contactLine').textContent = `Write to ${S.contactName} on WhatsApp to book a visit or order our products.`;
+$('gallery').innerHTML = (window.GALLERY||[]).map(g => `<img src="${esc(g)}" alt="" loading="lazy">`).join('');
+$('foot').textContent = `© ${new Date().getFullYear()} ${S.brand} · ${S.location}`;
+</script>
+</body>
+</html>
