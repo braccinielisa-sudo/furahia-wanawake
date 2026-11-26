@@ -56,7 +56,7 @@ h2.serif{font-size:clamp(32px,5vw,50px);line-height:1.05;margin-top:8px}
 
 .meaning{font-style:italic;font-family:'Cormorant Garamond',serif;font-size:clamp(18px,2.4vw,22px);margin-top:10px;max-width:620px;opacity:.95}
 .lead{color:var(--muted);font-size:17px;max-width:640px;margin-top:10px}
-.pphotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px 0 22px}
+.pphotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:26px 0 22px}
 .pphotos img{aspect-ratio:4/3;width:100%;object-fit:cover;border-radius:14px}
 .products .ask{display:inline-flex}
 .visit{background:#eae2d2;padding:64px 0}
@@ -75,6 +75,7 @@ h2.serif{font-size:clamp(32px,5vw,50px);line-height:1.05;margin-top:8px}
 .ask svg{width:18px;height:18px;fill:var(--wa)}
 
 /* Gallery */
+.gallery:empty{display:none}
 .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding-bottom:72px}
 .gallery img{aspect-ratio:1;width:100%;object-fit:cover;border-radius:12px}
 
@@ -89,7 +90,6 @@ footer{background:var(--deep);color:rgba(255,255,255,.55);font-size:12px;text-al
 @media (max-width:720px){
   .vgrid{grid-template-columns:1fr}
   .pphotos{grid-template-columns:1fr 1fr}
-  .pphotos img:last-child{display:none}
   .about{grid-template-columns:1fr;gap:20px;padding-block:40px}
   .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
   .hero{min-height:82vh}
