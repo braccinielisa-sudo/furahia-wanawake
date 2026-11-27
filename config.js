@@ -10,8 +10,8 @@ window.SITE = {
   whatsapp: "255678505535",                 // Machano, con 255 y sin +
   heroPhoto: "fotos/shop.jpg",
   headline: "Discover Furahia Wanawake",
-  intro: "A cooperative of women seaweed farmers in the village of Paje, Zanzibar.",
-  nameMeaning: "“Furahia” in Swahili means “to enjoy”, which represents how the work of our community together brings us purpose and joy.",
+  intro: "A women-led seaweed farming cooperative that operates in the village of Paje, Zanzibar.",
+  nameMeaning: "Furahia is the Swahili word for “to enjoy”, a name that captures the joy and purpose our community shares through our collective work.",
   promises: ["36 women", "Founded in 2011", "100% natural products"],
 
   aboutTitle: "Who we are",
@@ -27,11 +27,11 @@ window.SITE = {
 
   productsTitle: "Our natural products",
   productsText: "From this natural raw material we create a range of 100% natural cosmetic products, rich in minerals and perfect for nourishing the skin.",
-  productPhotos: ["fotos/shelf.jpg", "fotos/soaps.jpg", "fotos/wrapping.jpg"],
+  productPhotos: ["fotos/shelf.jpg", "fotos/soap-hands.jpg", "fotos/wrapping.jpg"],
 
   visitTitle: "Visit us!",
   visitIntro: "We’d love to welcome you to Furahia Wanawake. Here’s how you can experience our world:",
-  visitHow: "You can book your visit directly through this website, or ask your local tour guide in Zanzibar to arrange a visit for you.",
+  visitHow: "You can book your visit directly through this website, or you can ask your local tour guide in Zanzibar to arrange a visit for you.",
   instagram: "furahia__wanawake",
   photoCredit: "Elisa Braccini"
 };
@@ -39,15 +39,15 @@ window.SITE = {
 // What we do, paso a paso
 window.STEPS = [
   { title: "Low tide", photo: "fotos/low-tide-walk.jpg", text: "When the sea recedes, we head out to the seaweed farms along Paje Beach." },
-  { title: "Our farm", photo: "fotos/farm-water.jpg", text: "Our seaweed grows in rows tied between wooden sticks in the shallow lagoon." },
+  { title: "Our farm", photo: "fotos/farm-rows.jpg", text: "Our seaweed grows in rows tied between wooden sticks in the shallow lagoon." },
   { title: "Harvest by hand", photo: "fotos/harvest.jpg", text: "We harvest the seaweed by hand, walking through the shallow water." },
-  { title: "Sun-dried", photo: "fotos/farm-rows.jpg", text: "Once collected, the seaweed is spread out to dry under the hot Zanzibar sun for some days." }
+  { title: "Sun-dried", photo: "fotos/drying.jpg", text: "Once collected, the seaweed is spread out to dry under the hot Zanzibar sun for some days." }
 ];
 
 // Visit us: experiencias que se pueden reservar
 window.VISITS = [
   { name: "Seaweed Farm Tour", photo: "fotos/portrait.jpg", text: "Watch our women harvest seaweed at low tide." },
-  { name: "Shop Visit", photo: "fotos/shop.jpg", text: "Explore our range of handmade natural products." }
+  { name: "Shop Visit", photo: "fotos/soaps.jpg", text: "Explore our range of handmade natural products." }
 ];
 
 window.GALLERY = [];
